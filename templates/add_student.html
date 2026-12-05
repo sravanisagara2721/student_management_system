@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Add Student</h2>
+
+<form method="POST">
+
+    <input name="name" placeholder="Student Name" required>
+
+    <input name="email" type="email"
+    placeholder="Email" required>
+
+    <input name="course" placeholder="Course" required>
+
+    <input name="age" type="number"
+    placeholder="Age" min="1" max="120" required>
+
+    <button type="submit">Save Student</button>
+
+</form>
+
+{% endblock %}
